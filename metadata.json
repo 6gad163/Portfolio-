@@ -1,0 +1,6 @@
+{
+  "name": "Screenshot Metric Editor",
+  "description": "Precision editor for updating analytics screenshot metrics at native 1080x2400 resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
